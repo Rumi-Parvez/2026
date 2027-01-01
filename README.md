@@ -78,8 +78,7 @@ deployment বা backend configuration নিয়ে আটকে গেছি, 
   শিক্ষাবর্ষ                            2026--2028
 
   আগ্রহ                                Full Stack Development, AI, Software Engineering, Physics ও
-                                      Space Research
-
+                                      Space Research , Become a Businessman
   ক্যারিয়ার লক্ষ্য                       Junior Full Stack Developer / Software Engineer
 
   GitHub                              [Rumi-Parvez](https://github.com/Rumi-Parvez)
