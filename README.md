@@ -3,15 +3,19 @@
 > **"এক বছরে সবকিছু অর্জন করতে হবে---এমন নয়। প্রতিদিন একটু একটু করে এগিয়ে
 > যাওয়াটাই আসল অগ্রগতি।"** 💙
 
-```{=html}
+
 <p align="center">
-```
-`<img src="https://img.shields.io/badge/Year%20in%20Review-2026-6e13f9?style=for-the-badge" alt="2026 Year in Review">`{=html}
-`<img src="https://img.shields.io/badge/Journey-Learning%20%26%20Building-0ea5e9?style=for-the-badge" alt="Learning and Building">`{=html}
-`<img src="https://img.shields.io/badge/Focus-Full%20Stack%20%7C%20AI-16a34a?style=for-the-badge" alt="Full Stack and AI">`{=html}
-```{=html}
+  <img src="https://img.shields.io/badge/2026-My%20Journey-6e13f9?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/LEARN-Learn%20Every%20Day-0ea5e9?style=for-the-badge&logo=bookstack&logoColor=white" />
+  <img src="https://img.shields.io/badge/BUILD-Create%20Real%20Projects-16a34a?style=for-the-badge&logo=rocket&logoColor=white" />
+  <img src="https://img.shields.io/badge/GROW-Full%20Stack%20%26%20AI-f59e0b?style=for-the-badge&logo=code&logoColor=white" />
 </p>
-```
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,mongodb,postgres,tailwind,git,github,figma,vercel&perline=8" />
+</p>
+
+
 
 ------------------------------------------------------------------------
 
